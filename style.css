@@ -1,0 +1,139 @@
+/* Reset some default styling */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f4f8;
+  color: #333;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 400px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #00529b;
+}
+
+/* Input and button styling */
+input[type="text"] {
+  width: calc(100% - 90px);
+  padding: 10px 15px;
+  font-size: 1rem;
+  border: 1.8px solid #ddd;
+  border-radius: 6px 0 0 6px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus {
+  border-color: #00529b;
+}
+
+button#getWeatherBtn {
+  width: 80px;
+  padding: 10px;
+  font-size: 1rem;
+  background-color: #00529b;
+  color: white;
+  border: none;
+  border-radius: 0 6px 6px 0;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button#getWeatherBtn:hover {
+  background-color: #003f7d;
+}
+
+/* Weather display card */
+.weather-card {
+  margin-top: 25px;
+  padding: 20px;
+  background-color: #e1efff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 82, 155, 0.2);
+  text-align: center;
+}
+
+.weather-card h2 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  color: #003f7d;
+}
+
+.weather-card img {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 10px;
+}
+
+.weather-card p {
+  font-size: 1.2rem;
+  margin: 6px 0;
+  font-weight: 600;
+}
+
+/* Error message */
+.error {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #ffdddd;
+  color: #a94442;
+  border: 1px solid #a94442;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  body {
+    padding: 10px;
+  }
+
+  .container {
+    max-width: 100%;
+    padding: 15px;
+  }
+
+  input[type="text"] {
+    width: 100%;
+    border-radius: 6px;
+    margin-bottom: 10px;
+  }
+
+  button#getWeatherBtn {
+    width: 100%;
+    border-radius: 6px;
+  }
+
+  .weather-card img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .weather-card h2 {
+    font-size: 1.5rem;
+  }
+
+  .weather-card p {
+    font-size: 1rem;
+  }
+}
